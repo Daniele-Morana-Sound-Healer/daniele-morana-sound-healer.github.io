@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniele Morana – Sound Healer</title>
+    <!-- Font eleganti da Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #F9F7F2;      /* Sabbia chiarissimo / Avorio */
+            --text-main: #2C2A29;     /* Antracite caldo */
+            --text-muted: #6E6A66;    /* Grigio tortora */
+            --accent: #A68A64;        /* Oro antico / Bronzo */
+            --accent-hover: #8C7351;
+            --card-bg: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Intestazione */
+        header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .subtitle-top {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+            margin-bottom: 0.75rem;
+        }
+
+        .tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.4rem;
+            color: var(--text-muted);
+        }
+
+        /* Divisore minimale */
+        .divider {
+            width: 40px;
+            height: 1px;
+            background-color: var(--accent);
+            margin: 2.5rem auto;
+            opacity: 0.6;
+        }
+
+        /* Descrizione principale */
+        .bio-section {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .bio-section p {
+            font-size: 1.1rem;
+            font-weight: 300;
+            color: var(--text-main);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Sezione Prossimi Eventi (esempio modificabile) */
+        .events-box {
+            background-color: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            margin-bottom: 3rem;
+            text-align: center;
+            border: 1px solid rgba(166, 138, 100, 0.15);
+        }
+
+        .events-box h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .events-box p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Pulsanti */
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.85rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid rgba(44, 42, 41, 0.25);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-main);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin: 0 0.5rem;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        footer a:hover {
+            border-bottom-color: var(--accent);
+        }
+
+        /* Adattamento per smartphone */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.3rem;
+            }
+            .container {
+                padding: 3rem 1.25rem;
+            }
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <div class="subtitle-top">Sound Healer</div>
+            <h1>Daniele Morana</h1>
+            <p class="tagline">In evoluzione, dal pop alle campane tibetane.</p>
+        </header>
+
+        <div class="divider"></div>
+
+        <section class="bio-section">
+            <p>
+                Bagni sonori, esperienze immersive attraverso strumenti come campane tibetane, gong e strumenti ancestrali.
+            </p>
+        </section>
+
+        <section class="events-box">
+            <h2>Esperienze & Sessioni</h2>
+            <p>Scopri le prossime date di gruppo o richiedi una sessione individuale a Roma e dintorni.</p>
+            <div class="actions">
+                <!-- Sostituisci ILTUONUMERO con il tuo numero con prefisso 39 (es. 393331234567) -->
+                <a href="https://wa.me/3315849420" target="_blank" class="btn btn-primary">
+                    Contattami su WhatsApp
+                </a>
+                <!-- Sostituisci con il tuo link Instagram o Email -->
+                <a href="https://instagram.com/morana.frequenze?evlk=MTA5YzJoMXh4eHhvZQ%3D%3D&utm_source=qr" target="_blank" class="btn btn-secondary">
+                    Seguimi su Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Daniele Morana &bull; Sound Healer</p>
+    </footer>
+
+</body>
+</html>
